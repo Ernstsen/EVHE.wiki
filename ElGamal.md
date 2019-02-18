@@ -1,6 +1,7 @@
 # Key generation
 ## Finding a generator g for Gq
-`static BigInteger findGeneratorForGq(Primes primes) {
+`
+static BigInteger findGeneratorForGq(Primes primes) {
         // Sets g to random number in range [1;p-1]
         BigInteger g = getRandomNumModN(primes.getP());
 
@@ -16,4 +17,5 @@
 
         // pp. 9
         return g.pow(2);
-    }`
+    }
+`
