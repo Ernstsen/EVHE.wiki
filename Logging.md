@@ -2,6 +2,8 @@
 
 For the logging tasks of EVHE Apache's Log4j2 was selected. 
 
+This page will describe in short how to use the logger, how it logs from the server, and the best practices of logging
+
 ## Using Log4J2
 To use log4j2 you need to get a logger. This is done with `LogManager.getLogger(someClass.class)` where `LogManager` is from the package `org.apache.logging.log4j` and not the `java.util.logging.LogManager`.
 
