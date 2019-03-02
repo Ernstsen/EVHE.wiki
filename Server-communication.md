@@ -11,7 +11,7 @@ Request that requests the key-server to send a public-key to be used in the voti
  | Path   | /publicKey                  |
  | Params | None                        |
  | Resp   | Hexadecimal public key      |
- | Code   | 200/500/                    |
+ | Code   | 200/500                     |
 
 ## CalculateResult
 Request that requests the key-server to send a public-key to be used in the voting session.
@@ -26,3 +26,27 @@ Request that requests the key-server to send a public-key to be used in the voti
  | Code   | 200/500                     |
 
 # Public Server
+## Request Public key
+Request that requests the public server to send a public-key to be used in the voting session.
+
+404 is returned if the server does not yet have a public key in store
+ 
+ | key    |            value            |
+ |:------:| :---------------------------|
+ | Type   | GET                         |
+ | Path   | /publicKey                  |
+ | Params | None                        |
+ | Resp   | Hexadecimal public key      |
+ | Code   | 200/404/500                 |
+
+## Vote
+Request that posts an encrypted vote to the public server
+
+ | key    |            value            |
+ |:------:| :---------------------------|
+ | Type   | POST                        |
+ | Path   | /publicKey                  |
+ | Params | None                        |
+ | Body   | Tuple: (ID, Encrypted vote) |
+ | Resp   | Empty                       |
+ | Code   | 200/500                     |
