@@ -21,7 +21,7 @@ Request that requests the key-server to send a public-key to be used in the voti
  | Type   | POST                        |
  | Path   | /result                     |
  | Params | None                        |
- | Body   | List of encrypted votes     |
+ | Body   | Encrypted sum of all votes  |
  | Resp   | Sum of all votes            |
  | Code   | 200/500                     |
 
