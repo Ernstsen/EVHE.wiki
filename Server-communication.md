@@ -13,7 +13,7 @@ Request that requests the key-server to send a public-key to be used in the voti
  | Resp   | Hexadecimal public key      |
  | Code   | 200/500                     |
 
-## CalculateResult
+## GetResult
 Request that prompts the server for a plaintext of the given ciphertext
  
  | key    |            value            |
