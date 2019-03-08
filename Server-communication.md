@@ -42,7 +42,7 @@ Request that requests the public server to send a public-key to be used in the v
 ## Vote
 Request that posts an encrypted vote to the public server.
 
-Returns 403 `Permission Denied` if vote has already been cast
+Returns `403: Permission Denied` if vote has already been cast
 
  | key    |            value            |
  |:------:| :---------------------------|
