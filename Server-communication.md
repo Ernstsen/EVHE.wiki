@@ -14,7 +14,7 @@ Request that requests the key-server to send a public-key to be used in the voti
  | Code   | 200/500                     |
 
 ## CalculateResult
-Request that requests the key-server to send a public-key to be used in the voting session.
+Request that prompts the server for a plaintext of the given ciphertext
  
  | key    |            value            |
  |:------:| :---------------------------|
