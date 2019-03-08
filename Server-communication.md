@@ -40,7 +40,9 @@ Request that requests the public server to send a public-key to be used in the v
  | Code   | 200/404/500                 |
 
 ## Vote
-Request that posts an encrypted vote to the public server
+Request that posts an encrypted vote to the public server.
+
+Returns 403 `Permission Denied` if vote has already been cast
 
  | key    |            value            |
  |:------:| :---------------------------|
@@ -49,4 +51,4 @@ Request that posts an encrypted vote to the public server
  | Params | None                        |
  | Body   | Tuple: (ID, Encrypted vote) |
  | Resp   | Empty                       |
- | Code   | 200/500                     |
+ | Code   | 200/403/500                 |
