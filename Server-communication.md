@@ -45,7 +45,7 @@ Request that posts an encrypted vote to the public server
  | key    |            value            |
  |:------:| :---------------------------|
  | Type   | POST                        |
- | Path   | /publicKey                  |
+ | Path   | /vote                       |
  | Params | None                        |
  | Body   | Tuple: (ID, Encrypted vote) |
  | Resp   | Empty                       |
