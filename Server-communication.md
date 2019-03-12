@@ -51,4 +51,4 @@ Returns `403: Permission Denied` if vote has already been cast
  | Params | None                        |
  | Body   | Tuple: (ID, Encrypted vote) |
  | Resp   | Empty                       |
- | Code   | 200/403/500                 |
+ | Code   | 204/403/500                 |
