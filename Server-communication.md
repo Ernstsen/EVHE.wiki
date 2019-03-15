@@ -62,3 +62,14 @@ Returns `403: Permission Denied` if vote has already been cast
  | Params | None                        |
  | Resp   | newline seperated ids(HTML) |
  | Code   | 200/500                     |
+
+
+## Get result
+
+ | key    |            value            |
+ |:------:| :---------------------------|
+ | Type   | GET                         |
+ | Path   | /result                     |
+ | Params | None                        |
+ | Resp   | result as HTML              |
+ | Code   | 200/500                     |
