@@ -52,3 +52,13 @@ Returns `403: Permission Denied` if vote has already been cast
  | Body   | Tuple: (ID, Encrypted vote) |
  | Resp   | Empty                       |
  | Code   | 204/403/500                 |
+
+## Get voter identities
+
+ | key    |            value            |
+ |:------:| :---------------------------|
+ | Type   | GET                         |
+ | Path   | /generateVoters             |
+ | Params | None                        |
+ | Resp   | newline seperated ids(HTML) |
+ | Code   | 200/500                     |
