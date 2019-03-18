@@ -1,8 +1,11 @@
 The system contains multiple servers, which all have APIs. These APIs can be found on this page. Communication is through REST.
 
-# Key Server
+# SSL
 
-## Request Public key
+# API
+## Key Server
+
+### Request Public key
 Request that requests the key-server to send a public-key to be used in the voting session.
  
  | key    |            value            |
@@ -13,7 +16,7 @@ Request that requests the key-server to send a public-key to be used in the voti
  | Resp   | Hexadecimal public key      |
  | Code   | 200/500                     |
 
-## GetResult
+### GetResult
 Request that prompts the server for a plaintext of the given ciphertext
  
  | key    |            value            |
@@ -25,8 +28,8 @@ Request that prompts the server for a plaintext of the given ciphertext
  | Resp   | Sum of all votes            |
  | Code   | 200/500                     |
 
-# Public Server
-## Request Public key
+## Public Server
+### Request Public key
 Request that requests the public server to send a public-key to be used in the voting session.
 
 404 is returned if the server does not yet have a public key in store
@@ -39,7 +42,7 @@ Request that requests the public server to send a public-key to be used in the v
  | Resp   | Hexadecimal public key      |
  | Code   | 200/404/500                 |
 
-## Vote
+### Vote
 Request that posts an encrypted vote to the public server.
 
 Returns `403: Permission Denied` if vote has already been cast
@@ -53,7 +56,7 @@ Returns `403: Permission Denied` if vote has already been cast
  | Resp   | Empty                       |
  | Code   | 204/403/500                 |
 
-## Get voter identities
+### Get voter identities
 
  | key    |            value            |
  |:------:| :---------------------------|
@@ -64,7 +67,7 @@ Returns `403: Permission Denied` if vote has already been cast
  | Code   | 200/500                     |
 
 
-## Get result
+### Get result
 
  | key    |            value            |
  |:------:| :---------------------------|
