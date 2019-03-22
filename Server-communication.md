@@ -84,3 +84,31 @@ Returns `403: Permission Denied` if vote has already been cast
  | Params | None                        |
  | Resp   | result as HTML              |
  | Code   | 200/500                     |
+
+# Iteration 2
+For iteration two the API needed to be updated to change the nature of the public server to become that of a bulletin board.
+
+For the vote verification part of the iteration to work the signature of votes will also need to be updated
+
+For this the following API entries were added to `PublicServer`:
+
+### Get votes
+
+ | key    |            value            |
+ |:------:| :---------------------------|
+ | Type   | GET                         |
+ | Path   | /getVotes                   |
+ | Params | None                        |
+ | Resp   | List of votes               |
+ | Code   | 200/404/500                 |
+
+### Vote
+ | key    |            value            |
+ |:------:| :---------------------------|
+ | Type   | POST                        |
+ | Path   | /vote                       |
+ | Params | None                        |
+ | Body   | Tuple:(ID, Enc(vote), proof)|
+ | Resp   | Empty                       |
+ | Code   | 204/403/500                 |
+Where proof is a proof that the vote is either 0 or 1.
