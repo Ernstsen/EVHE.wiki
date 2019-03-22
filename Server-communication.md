@@ -111,4 +111,5 @@ For this the following API entries were added to `PublicServer`:
  | Body   | Tuple:(ID, Enc(vote), proof)|
  | Resp   | Empty                       |
  | Code   | 204/403/500                 |
+
 Where proof is a proof that the vote is either 0 or 1.
