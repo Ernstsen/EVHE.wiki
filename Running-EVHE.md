@@ -13,7 +13,9 @@ The first step is to launch the bulletin board at the first instance using `bin/
 
 ## Trusted Dealer
 Secondly a trusted dealer should be run. The trusted dealer creates a distributed keypair for the system, and an RSA keypair for itself. The system works under the assumption that all voters are in possession of the RSA publicKey, so this should be distributed to all participants.
+
 The trusted dealer needs to know the number of decryption authorities to be used in the system, and the fault toleration. The values for these are `servers=3` meaning three partial keypairs are created and `degree=1` meaning that the system needs atleast 2 (`degree+1`) decryption authorities to successfully decrypt. 
+
 The trusted dealer will place one file for each decryption authority in `./initFiles/` and rsa public and private-key ind `./rsa/`. **Remember: The RSA private key must be distributed with the clients**
 
 `bin/trustedDealer.sh` takes number of minutes for the poll to run. If the poll should run for an hour it should be called as follows: `bin/trustedDealer.sh 60`.
