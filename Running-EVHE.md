@@ -2,7 +2,7 @@
 To use EVHE for a vote some setup must be done. This is described in this article.
 EVHE is a distributed service and for optimal security all server instances should run on different machines. 
 
-In the `bin` folder there is a list on launch-scripts which contains standard setup. These are used for this setup guide.
+In the `bin` folder there is a number of launch-scripts which contains standard setups, which is used in this setup guide.
 By running `bin/run.sh -h` from a terminal configuration information is printed to the console.
 
 # Instances
